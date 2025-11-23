@@ -324,10 +324,103 @@ $$= \boxed{-3x^2 + 8x + 60}$$
 
 ---
 
-# 💬 Options supplémentaires
+# 📌 FICHE RÉSUMÉ – Identités remarquables & Développements / Factorisations (3ᵉ)
 
-Si tu veux, je peux ajouter :
+## 🔶 1. Les signes (rappel rapide)
 
-* ✅ Un mini-contrôle pour ton élève
-* ✅ Une fiche récapitulatif A4
-* ✅ D'autres exercices du même niveau
+### ➕ Addition
+- Même signe → on additionne  
+- Signes différents → on soustrait  
+- Le signe du résultat = signe du nombre le plus grand (en valeur absolue)
+
+### ➖ Soustraction
+- Soustraire = ajouter l’opposé.
+
+### ✖️ Multiplication
+- (+) × (+) = +  
+- (–) × (–) = +  
+- (+) × (–) = –  
+- (–) × (+) = –
+
+### ➗ Division
+- Même signe → +  
+- Signes différents → –
+
+---
+
+## 🔶 2. Les parenthèses
+
+### Si la parenthèse est précédée de « + » :
+Les signes **ne changent pas**.  
+Ex :  
++(3 – 5 + 2) = 3 – 5 + 2
+
+### Si la parenthèse est précédée de « – » :
+Tous les signes **changent**.  
+Ex :  
+–(3 – 5 + 2) = –3 + 5 – 2
+
+---
+
+## 🔶 3. Identités remarquables (à connaître absolument)
+
+### 1️⃣ \((a + b)^2 = a^2 + 2ab + b^2\)
+
+### 2️⃣ \((a - b)^2 = a^2 - 2ab + b^2\)
+
+### 3️⃣ \((a - b)(a + b) = a^2 - b^2\)
+
+---
+
+## 🔶 4. Développer
+
+On multiplie **terme par terme**.
+
+Ex :  
+3(2x – 5) = 6x – 15
+
+---
+
+## 🔶 5. Factoriser
+
+### ✔ Facteur commun
+Ex :  
+4x + 8 = 4(x + 2)
+
+### ✔ Identité remarquable
+Ex :  
+x² – 9 = (x – 3)(x + 3)
+
+---
+
+## 🔶 6. Reconnaître une identité remarquable
+
+Pour reconnaître :  
+- deux **carrés**  
+- un terme du milieu qui ressemble à **2ab** ou **–2ab**
+
+Ex :  
+9x² + 12x + 4 = (3x + 2)²
+
+---
+
+## 🔶 7. Méthodologie rapide
+
+### ✔ Développer
+1. Enlever les parenthèses  
+2. Appliquer les signes  
+3. Multiplier  
+4. Réduire (regrouper les termes)
+
+### ✔ Factoriser
+1. Chercher le facteur commun  
+2. Sinon identifier une identité remarquable  
+3. Écrire sous forme factorisée :
+   - (a + b)²  
+   - (a – b)²  
+   - (a – b)(a + b)
+
+---
+
+# 📌 FIN DE LA FICHE (1 page)
+
